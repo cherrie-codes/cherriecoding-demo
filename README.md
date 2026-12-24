@@ -1,4 +1,4 @@
 # cherriecoding-demo
 This is my first Git Repository.
-Test git repo
+Test git repository.
 <br> author : khyati vadhava
